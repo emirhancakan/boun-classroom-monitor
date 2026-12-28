@@ -1,6 +1,6 @@
 {
   "semester": "2026/2027-3",
-  "generatedAt": "2026-12-25T10:05:15",
+  "generatedAt": "2026-12-28T11:04:10",
   "slotTimes": {
     "1": {
       "start": "09:00",
@@ -875,6 +875,154 @@
       ]
     },
     {
+      "code": "FILM370",
+      "section": "01",
+      "department": "FILM AND MEDIA STUDIES",
+      "departmentCode": "FILM",
+      "name": "SHORT FILM WORKSHOP",
+      "credit": 3,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "ALİ MURAT  AKSER",
+          "day": "M",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ALİ MURAT  AKSER",
+          "day": "M",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ALİ MURAT  AKSER",
+          "day": "M",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ALİ MURAT  AKSER",
+          "day": "M",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ALİ MURAT  AKSER",
+          "day": "M",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ALİ MURAT  AKSER",
+          "day": "M",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ALİ MURAT  AKSER",
+          "day": "T",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ALİ MURAT  AKSER",
+          "day": "T",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ALİ MURAT  AKSER",
+          "day": "T",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ALİ MURAT  AKSER",
+          "day": "T",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ALİ MURAT  AKSER",
+          "day": "T",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "ALİ MURAT  AKSER",
+          "day": "T",
+          "slot": 8,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "FILM436",
+      "section": "01",
+      "department": "FILM AND MEDIA STUDIES",
+      "departmentCode": "FILM",
+      "name": "CINEMA AND THE GRAPHIC NOVEL",
+      "credit": 3,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "MEHMET EMİN ADANALI",
+          "day": "W",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MEHMET EMİN ADANALI",
+          "day": "W",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MEHMET EMİN ADANALI",
+          "day": "W",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MEHMET EMİN ADANALI",
+          "day": "W",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MEHMET EMİN ADANALI",
+          "day": "W",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MEHMET EMİN ADANALI",
+          "day": "W",
+          "slot": 8,
+          "room": ""
+        }
+      ]
+    },
+    {
       "code": "FLED224",
       "section": "01",
       "department": "FOREIGN LANGUAGE EDUCATION",
@@ -923,6 +1071,59 @@
           "instructor": "SUMRU AKCAN",
           "day": "Th",
           "slot": 2,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "ED  402",
+      "section": "01",
+      "department": "GUIDANCE & PSYCHOLOGICAL COUNSELING",
+      "departmentCode": "GUID",
+      "name": "EDUCATION AND GLOBALIZATION",
+      "credit": 3,
+      "ects": 5,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "MUSTAFA ÖZTÜRK",
+          "day": "W",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MUSTAFA ÖZTÜRK",
+          "day": "W",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MUSTAFA ÖZTÜRK",
+          "day": "W",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MUSTAFA ÖZTÜRK",
+          "day": "Th",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MUSTAFA ÖZTÜRK",
+          "day": "Th",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MUSTAFA ÖZTÜRK",
+          "day": "Th",
+          "slot": 7,
           "room": ""
         }
       ]
