@@ -1,6 +1,6 @@
 {
   "semester": "2026/2027-3",
-  "generatedAt": "2026-12-28T11:04:10",
+  "generatedAt": "2026-12-29T10:41:20",
   "slotTimes": {
     "1": {
       "start": "09:00",
@@ -359,6 +359,140 @@
           "instructor": "FİLİZ EMLİK",
           "day": "T",
           "slot": 8,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "CET 360",
+      "section": "01",
+      "department": "COMPUTER EDUCATION & EDUCATIONAL TECHNOLOGY",
+      "departmentCode": "CET",
+      "name": "INSTRUCTIONAL TECHNOLOGIES & MATERIALS D",
+      "credit": 3,
+      "ects": 5,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "RIDVAN ATA",
+          "day": "M",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "RIDVAN ATA",
+          "day": "M",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "RIDVAN ATA",
+          "day": "M",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "RIDVAN ATA",
+          "day": "M",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "RIDVAN ATA",
+          "day": "T",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "RIDVAN ATA",
+          "day": "T",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "RIDVAN ATA",
+          "day": "T",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "RIDVAN ATA",
+          "day": "T",
+          "slot": 5,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "CET 360",
+      "section": "02",
+      "department": "COMPUTER EDUCATION & EDUCATIONAL TECHNOLOGY",
+      "departmentCode": "CET",
+      "name": "INSTRUCTIONAL TECHNOLOGIES & MATERIALS D",
+      "credit": 3,
+      "ects": 5,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "RIDVAN ATA",
+          "day": "W",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "RIDVAN ATA",
+          "day": "W",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "RIDVAN ATA",
+          "day": "W",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "RIDVAN ATA",
+          "day": "W",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "RIDVAN ATA",
+          "day": "Th",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "RIDVAN ATA",
+          "day": "Th",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "RIDVAN ATA",
+          "day": "Th",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "RIDVAN ATA",
+          "day": "Th",
+          "slot": 5,
           "room": ""
         }
       ]
@@ -996,13 +1130,6 @@
           "type": "LECT",
           "instructor": "MEHMET EMİN ADANALI",
           "day": "W",
-          "slot": 5,
-          "room": ""
-        },
-        {
-          "type": "LECT",
-          "instructor": "MEHMET EMİN ADANALI",
-          "day": "W",
           "slot": 6,
           "room": ""
         },
@@ -1018,6 +1145,66 @@
           "instructor": "MEHMET EMİN ADANALI",
           "day": "W",
           "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MEHMET EMİN ADANALI",
+          "day": "W",
+          "slot": 9,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "FILM48D",
+      "section": "01",
+      "department": "FILM AND MEDIA STUDIES",
+      "departmentCode": "FILM",
+      "name": "SPECIAL TOPICS IN FILM STUDIES: ECOCINEMA",
+      "credit": 3,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "MEHMET EMİN ADANALI",
+          "day": "F",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MEHMET EMİN ADANALI",
+          "day": "F",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MEHMET EMİN ADANALI",
+          "day": "F",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MEHMET EMİN ADANALI",
+          "day": "F",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MEHMET EMİN ADANALI",
+          "day": "F",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "MEHMET EMİN ADANALI",
+          "day": "F",
+          "slot": 9,
           "room": ""
         }
       ]
@@ -2072,42 +2259,42 @@
           "type": "LECT",
           "instructor": "DEVRİM GÜVEN",
           "day": "T",
-          "slot": 1,
+          "slot": 5,
           "room": ""
         },
         {
           "type": "LECT",
           "instructor": "DEVRİM GÜVEN",
           "day": "T",
-          "slot": 2,
+          "slot": 6,
           "room": ""
         },
         {
           "type": "LECT",
           "instructor": "DEVRİM GÜVEN",
           "day": "W",
-          "slot": 1,
+          "slot": 5,
           "room": ""
         },
         {
           "type": "LECT",
           "instructor": "DEVRİM GÜVEN",
           "day": "W",
-          "slot": 2,
+          "slot": 6,
           "room": ""
         },
         {
           "type": "LECT",
           "instructor": "DEVRİM GÜVEN",
           "day": "Th",
-          "slot": 1,
+          "slot": 5,
           "room": ""
         },
         {
           "type": "LECT",
           "instructor": "DEVRİM GÜVEN",
           "day": "Th",
-          "slot": 2,
+          "slot": 6,
           "room": ""
         }
       ]
@@ -2267,6 +2454,59 @@
           "instructor": "MUHAMMET ARICAN",
           "day": "Th",
           "slot": 3,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "SCED48S",
+      "section": "01",
+      "department": "MATHEMATICS AND SCIENCE EDUCATION",
+      "departmentCode": "SCED",
+      "name": "SP.TP.SCIENCE ON SCREN:VISUAL MEDIA AND SCIENTIFIC LITERACY",
+      "credit": 3,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "DEVRİM GÜVEN",
+          "day": "T",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "DEVRİM GÜVEN",
+          "day": "T",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "DEVRİM GÜVEN",
+          "day": "W",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "DEVRİM GÜVEN",
+          "day": "W",
+          "slot": 8,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "DEVRİM GÜVEN",
+          "day": "Th",
+          "slot": 7,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "DEVRİM GÜVEN",
+          "day": "Th",
+          "slot": 8,
           "room": ""
         }
       ]
@@ -5424,42 +5664,42 @@
       "meetings": [
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "EZGİ GÜNER",
           "day": "T",
           "slot": 2,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "EZGİ GÜNER",
           "day": "T",
           "slot": 3,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "EZGİ GÜNER",
           "day": "T",
           "slot": 4,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "EZGİ GÜNER",
           "day": "Th",
           "slot": 2,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "EZGİ GÜNER",
           "day": "Th",
           "slot": 3,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "EZGİ GÜNER",
           "day": "Th",
           "slot": 4,
           "room": ""
@@ -5477,42 +5717,42 @@
       "meetings": [
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "İREM YILDIRIM",
           "day": "T",
           "slot": 5,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "İREM YILDIRIM",
           "day": "T",
           "slot": 6,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "İREM YILDIRIM",
           "day": "W",
           "slot": 5,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "İREM YILDIRIM",
           "day": "W",
           "slot": 6,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "İREM YILDIRIM",
           "day": "Th",
           "slot": 5,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "İREM YILDIRIM",
           "day": "Th",
           "slot": 6,
           "room": ""
@@ -5530,42 +5770,42 @@
       "meetings": [
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "BURCU BUĞU BÜYÜKTAŞ",
           "day": "M",
           "slot": 7,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "BURCU BUĞU BÜYÜKTAŞ",
           "day": "M",
           "slot": 8,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "BURCU BUĞU BÜYÜKTAŞ",
           "day": "T",
           "slot": 7,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "BURCU BUĞU BÜYÜKTAŞ",
           "day": "T",
           "slot": 8,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "BURCU BUĞU BÜYÜKTAŞ",
           "day": "W",
           "slot": 7,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "BURCU BUĞU BÜYÜKTAŞ",
           "day": "W",
           "slot": 8,
           "room": ""
@@ -5583,42 +5823,42 @@
       "meetings": [
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "ANNA ZADROZNA",
           "day": "M",
           "slot": 3,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "ANNA ZADROZNA",
           "day": "M",
           "slot": 4,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "ANNA ZADROZNA",
           "day": "W",
           "slot": 3,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "ANNA ZADROZNA",
           "day": "W",
           "slot": 4,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "ANNA ZADROZNA",
           "day": "Th",
           "slot": 3,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "ANNA ZADROZNA",
           "day": "Th",
           "slot": 4,
           "room": ""
@@ -5636,42 +5876,42 @@
       "meetings": [
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "REMZİYE GÜL ASLAN",
           "day": "M",
           "slot": 5,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "REMZİYE GÜL ASLAN",
           "day": "M",
           "slot": 6,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "REMZİYE GÜL ASLAN",
           "day": "T",
           "slot": 5,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "REMZİYE GÜL ASLAN",
           "day": "T",
           "slot": 6,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "REMZİYE GÜL ASLAN",
           "day": "W",
           "slot": 5,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "REMZİYE GÜL ASLAN",
           "day": "W",
           "slot": 6,
           "room": ""
@@ -5689,42 +5929,42 @@
       "meetings": [
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "OZAN EREN",
           "day": "Th",
           "slot": 6,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "OZAN EREN",
           "day": "Th",
           "slot": 7,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "OZAN EREN",
           "day": "Th",
           "slot": 8,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "OZAN EREN",
           "day": "F",
           "slot": 6,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "OZAN EREN",
           "day": "F",
           "slot": 7,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "OZAN EREN",
           "day": "F",
           "slot": 8,
           "room": ""
@@ -5742,42 +5982,42 @@
       "meetings": [
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "BETÜL AYKAÇ",
           "day": "T",
           "slot": 3,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "BETÜL AYKAÇ",
           "day": "T",
           "slot": 4,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "BETÜL AYKAÇ",
           "day": "W",
           "slot": 3,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "BETÜL AYKAÇ",
           "day": "W",
           "slot": 4,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "BETÜL AYKAÇ",
           "day": "F",
           "slot": 3,
           "room": ""
         },
         {
           "type": "LECT",
-          "instructor": "STAFF STAFF",
+          "instructor": "BETÜL AYKAÇ",
           "day": "F",
           "slot": 4,
           "room": ""
