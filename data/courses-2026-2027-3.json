@@ -1,6 +1,6 @@
 {
   "semester": "2026/2027-3",
-  "generatedAt": "2026-12-29T10:41:20",
+  "generatedAt": "2026-12-31T10:28:47",
   "slotTimes": {
     "1": {
       "start": "09:00",
@@ -2872,6 +2872,52 @@
       ]
     },
     {
+      "code": "PHIL314",
+      "section": "01",
+      "department": "PHILOSOPHY",
+      "departmentCode": "PHIL",
+      "name": "HISTORY OF PHILOSOPHY IV",
+      "credit": 3,
+      "ects": 6,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "M",
+          "slot": 1,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "M",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 6,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "F",
+          "slot": 6,
+          "room": ""
+        }
+      ]
+    },
+    {
       "code": "PHIL461",
       "section": "01",
       "department": "PHILOSOPHY",
@@ -5464,11 +5510,106 @@
       ]
     },
     {
-      "code": "RUS 201",
+      "code": "RUS 102",
       "section": "01",
       "department": "SCHOOL OF FOREIGN LANGUAGES",
       "departmentCode": "YADYOK",
-      "name": "PRE-INTERMEDIATE RUSSIAN I",
+      "name": "ELEMENTARY RUSSIAN II",
+      "credit": 3,
+      "ects": 7,
+      "meetings": [
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "M",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "M",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "M",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "M",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "T",
+          "slot": 5,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 2,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 3,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 4,
+          "room": ""
+        },
+        {
+          "type": "LECT",
+          "instructor": "STAFF STAFF",
+          "day": "W",
+          "slot": 5,
+          "room": ""
+        }
+      ]
+    },
+    {
+      "code": "RUS 202",
+      "section": "01",
+      "department": "SCHOOL OF FOREIGN LANGUAGES",
+      "departmentCode": "YADYOK",
+      "name": "PRE-INTERMEDIATE RUSSIAN II",
       "credit": 3,
       "ects": 7,
       "meetings": [
